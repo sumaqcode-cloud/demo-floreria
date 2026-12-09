@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Florería Esencial: Flores que hablan de amor y belleza. Arreglos florales para cada ocasión especial.">
+    <meta name="theme-color" content="#f48fb1">
+    <title>FLORERÍA ESENCIAL | Flores que Hablan de Amor</title>
+    
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+        <div class="container nav-wrap">
+            <a class="brand" href="#inicio" aria-label="Inicio Florería Esencial">
+                <img src="assets/logo/favicon.svg" alt="" class="brand-logo" width="40" height="40">
+                <div class="brand-text">
+                    <span class="business-name" data-config="businessName">FLORERÍA ESENCIAL</span>
+                    <small class="tagline" data-config="tagline">Flores que hablan de amor y belleza.</small>
+                </div>
+            </a>
+            
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a class="nav-cta" data-whatsapp="order" href="#">Pedir por WhatsApp</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Arreglos florales únicos</p>
+                    <h1>Flores que transmiten <em>emociones.</em></h1>
+                    <p class="hero-copy">En Esencial Florería creamos arreglos con estilo y elegancia para celebrar tus momentos más importantes.</p>
+                    <div class="hero-actions">
+                        <a href="#productos" class="button button-primary">Ver Arreglos</a>
+                        <a href="#" class="button button-outline" data-whatsapp="general">Consultar Pedido</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/hero/hero.jpg" alt="Arreglo floral premium de Florería Esencial" width="1200" height="1000" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-info">
+            <div class="container quick-grid">
+                <div class="info-item"><span class="info-icon">✂️</span><div><small>Calidad</small><strong>Flores Frescas</strong></div></div>
+                <div class="info-item"><span class="info-icon">🕒</span><div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 7 PM</strong></div></div>
+                <a href="tel:+51945625991" class="info-item" data-phone-link>
+                    <span class="info-icon">📞</span><div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
+                </a>
+                <div class="info-item"><span class="info-icon">📍</span><div><small>Delivery</small><strong>Envíos a Domicilio</strong></div></div>
+            </div>
+        </section>
+
+        <section class="section categories-section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">Nuestras Colecciones</p>
+                    <h2>Categorías de <em>Flores</em></h2>
+                </div>
+                <div class="categories-grid" id="categories-list"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt products-section" id="productos">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="heading-content">
+                        <p class="eyebrow">Arreglos Destacados</p>
+                        <h2>Nuestra <em>Colección</em></h2>
+                    </div>
+                    <div class="filter-controls">
+                        <button class="filter-btn active" data-filter="all">Todos</button>
+                    </div>
+                </div>
+                <div class="products-grid" id="products-list"></div>
+            </div>
+        </section>
+
+        <section class="section promos-section">
+            <div class="container">
+                <div class="promos-grid" id="promos-list"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt about-section" id="nosotros">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="assets/images/about/local.jpg" alt="Interior de Florería Esencial" width="1200" height="1000" onerror="this.style.display='none'">
+                </div>
+                <div class="about-content">
+                    <p class="eyebrow">Nuestra Misión</p>
+                    <h2>Elegancia floral y <em>emociones auténticas.</em></h2>
+                    <p data-config="aboutText">En Esencial Florería creamos arreglos florales que transmiten emociones y embellecen tus momentos más importantes...</p>
+                    <ul class="check-list">
+                        <li>Flores frescas de estación y especializadas.</li>
+                        <li>Diseño artesanal y único para cada arreglo.</li>
+                        <li>Entrega puntual y servicio personalizado.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contacto">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <div class="section-heading">
+                        <p class="eyebrow">Pedidos y Consultas</p>
+                        <h2>¡Haz tu pedido de <em>arreglos florales</em>!</h2>
+                    </div>
+                    <p>Escríbenos para consultar disponibilidad de arreglos y hacer tu pedido por WhatsApp.</p>
+                    <div class="contact-methods">
+                        <div class="method-item"><span>📍</span><p data-config="address">Calle de los Jazmines 321, Arequipa</p></div>
+                        <div class="method-item"><span>📞</span><p><a href="tel:+51945625991" data-config="phoneDisplay">+51 945 625 991</a></p></div>
+                        <div class="method-item"><span>✉️</span><p><a href="mailto:contacto@esencial.pe" data-config="email">contacto@esencial.pe</a></p></div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group"><label for="contact-name">Tu Nombre</label><input type="text" id="contact-name" name="name" required></div>
+                        <div class="form-group"><label for="contact-message">Arreglo / Consulta</label><textarea id="contact-message" name="message" rows="3" required></textarea></div>
+                        <button type="submit" class="button button-primary full-width">Enviar Pedido por WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section"><div class="map-container" id="map-wrap"></div></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong data-config="businessName">FLORERÍA ESENCIAL</strong>
+                <p data-config="footerText">Flores frescas y arreglos únicos para cada ocasión.</p>
+                <div class="footer-social">
+                    <a href="#" data-social="facebook" aria-label="Facebook" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+                    </a>
+                    <a href="#" data-social="instagram" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.8c-3.15 0-3.52.01-4.76.07-1.15.05-1.77.24-2.19.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.42-.35 1.04-.4 2.19-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.05 1.15.24 1.77.4 2.19.21.55.47.94.88 1.35.41.41.8.67 1.35.88.42.16 1.04.35 2.19.4 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.15-.05 1.77-.24 2.19-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.42.35-1.04.4-2.19.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.15-.24-1.77-.4-2.19a3.6 3.6 0 0 0-.88-1.35 3.6 3.6 0 0 0-1.35-.88c-.42-.16-1.04-.35-2.19-.4-1.24-.06-1.61-.07-4.76-.07zm0 3.06a4.98 4.98 0 1 1 0 9.96 4.98 4.98 0 0 1 0-9.96zm0 8.21a3.23 3.23 0 1 0 0-6.46 3.23 3.23 0 0 0 0 6.46zm6.34-8.41a1.16 1.16 0 1 1-2.32 0 1.16 1.16 0 0 1 2.32 0z"/></svg>
+                    </a>
+                    <a href="#" data-social="tiktok" aria-label="TikTok" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82a5.5 5.5 0 0 1-1.3-3.62h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V8.96a5.7 5.7 0 0 0-.78-.05 5.7 5.7 0 1 0 5.7 5.7V8.9a8.6 8.6 0 0 0 5 1.6V7.4a5.5 5.5 0 0 1-3.7-1.58z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <nav><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a></nav>
+            </div>
+            <div class="footer-schedule">
+                <h3>Horarios</h3>
+                <ul id="schedule-list"></ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container"><p>&copy; <span id="current-year"></span> Florería Esencial. Todos los derechos reservados.</p></div>
+        </div>
+    </footer>
+
+    <script src="config/site-config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

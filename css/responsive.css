@@ -1,0 +1,88 @@
+/* Responsive Florería */
+
+@media (max-width: 1024px) {
+    .hero { padding: 70px 0; }
+    .hero h1 { font-size: 2.8rem; }
+    .quick-grid { grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .categories-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { gap: 40px; }
+    .contact-grid { gap: 40px; }
+    .promo-content { padding: 36px; }
+}
+
+@media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-image { min-height: 340px; order: -1; }
+    .promo-card { grid-template-columns: 1fr; }
+    .promo-image { min-height: 240px; }
+}
+
+@media (max-width: 768px) {
+    .section { padding: 60px 0; }
+    .nav-wrap { padding: 0 15px; }
+
+    .menu-toggle { display: flex; }
+    .main-nav {
+        position: fixed;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 72px);
+        background: var(--bg-white);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 24px 22px 40px;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 999;
+        overflow-y: auto;
+        box-shadow: 0 12px 30px rgba(194, 24, 91, 0.12);
+    }
+    .main-nav.active { transform: translateX(0); }
+    .main-nav a:not(.nav-cta) {
+        padding: 16px 6px;
+        border-bottom: 1px solid var(--bg-light);
+        font-size: 1rem;
+    }
+    .main-nav a:not(.nav-cta)::after { display: none; }
+    .main-nav .nav-cta { text-align: center; margin-top: 22px; }
+    body.menu-open { overflow: hidden; }
+
+    .hero { padding: 55px 0; }
+    .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 34px; }
+    .hero-copy { margin-left: auto; margin-right: auto; }
+    .hero-actions { justify-content: center; }
+    .hero-image { min-height: 320px; }
+    .image-placeholder { min-height: 300px; }
+
+    .quick-grid { grid-template-columns: 1fr; }
+    .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .category-card { padding: 22px 14px; }
+    .category-img { width: 90px; height: 90px; }
+
+    .section-heading { margin-bottom: 30px; }
+    .products-grid { grid-template-columns: 1fr; }
+    .filter-controls { width: 100%; }
+
+    .promo-content { padding: 28px 24px; align-items: stretch; }
+    .promo-content .button { text-align: center; }
+
+    .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+    .contact-form { padding: 28px 22px; }
+
+    .footer-grid { grid-template-columns: 1fr; gap: 38px; padding-bottom: 44px; }
+    .site-footer { padding-top: 60px; }
+}
+
+@media (max-width: 480px) {
+    .hero h1 { font-size: 2.1rem; }
+    .hero-actions .button { width: 100%; text-align: center; }
+    .brand-logo { width: 38px; height: 38px; }
+    .business-name { font-size: 1.05rem; }
+    .tagline { font-size: 0.66rem; }
+    .categories-grid { grid-template-columns: 1fr; }
+    .filter-btn { font-size: 0.76rem; padding: 8px 14px; }
+    .product-image { height: 230px; }
+    .method-item { align-items: flex-start; }
+}
