@@ -115,7 +115,7 @@ function renderProducts(filter) {
                 <p class="product-desc">${prod.description}</p>
                 <div class="product-footer">
                     <span class="product-price">${prod.price ? 'S/ ' + prod.price : 'Consultar'}</span>
-                    <a href="#" class="btn-buy-ws" data-whatsapp="product" title="Consultar por WhatsApp" aria-label="Consultar ${prod.name} por WhatsApp">
+                    <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="btn-buy-ws" data-whatsapp="product" title="Consultar por WhatsApp" aria-label="Consultar ${prod.name} por WhatsApp">
                         ${WHATSAPP_ICON}
                     </a>
                 </div>
@@ -147,7 +147,7 @@ function renderPromotions() {
                 <h3>${promo.title}</h3>
                 <p>${promo.description}</p>
                 ${promo.validUntil ? `<span class="promo-valid">${promo.validUntil}</span>` : ''}
-                <a href="#" class="button button-primary" data-promo="${promo.title}">Aprovechar oferta</a>
+                <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-primary" data-promo="${promo.title}">Aprovechar oferta</a>
             </div>
         </article>
     `).join('');
