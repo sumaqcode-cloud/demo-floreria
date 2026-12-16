@@ -20,11 +20,12 @@
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/ubicacion.css">
+    <link rel="stylesheet" href="css/portada.css">
     <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
@@ -56,30 +57,50 @@
 
     <main id="contenido">
         <section class="hero">
-            <div class="container hero-grid">
-                <div class="hero-content">
-                    <p class="eyebrow">Arreglos florales únicos</p>
-                    <h1>Flores que transmiten <em>emociones.</em></h1>
-                    <p class="hero-copy">En Esencial Florería creamos arreglos con estilo y elegancia para celebrar tus momentos más importantes.</p>
-                    <div class="hero-actions">
-                        <a href="#productos" class="button button-primary">Ver Arreglos</a>
-                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consultar Pedido</a>
-                    </div>
+            <div class="vitrina-texto">
+                <h1>Flores para decirlo sin palabras.</h1>
+                <p class="hero-copy">Arreglos hechos el mismo día en la calle de los Jazmines, con envío a toda Arequipa.</p>
+                <div class="hero-actions">
+                    <a href="#productos" class="button flor-btn">Ver todos los arreglos</a>
+                    <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="flor-link" data-whatsapp="general">Pedir uno a medida</a>
                 </div>
-                <div class="hero-image">
-                    <img src="assets/images/hero/hero.jpg" alt="Arreglo floral premium de Florería Esencial" width="1200" height="1000" onerror="this.style.display='none'">
-                </div>
+            </div>
+            <div class="vitrina-flores">
+                <figure class="ramo">
+                    <img src="assets/images/hero/ramo-celebracion.webp" alt="Arreglo grande de hortensias, rosas y girasoles" width="800" height="1200" fetchpriority="high">
+                    <figcaption>
+                        <span>Arreglo Celebración Premium</span>
+                        <b>S/ 250</b>
+                        <a href="https://wa.me/51945625991?text=Hola%2C%20quiero%20pedir%20el%20Arreglo%20Celebraci%C3%B3n%20Premium.%20%C2%BFPara%20cu%C3%A1ndo%20lo%20tendr%C3%ADan%3F" target="_blank" rel="noopener">Pedir este</a>
+                    </figcaption>
+                </figure>
+                <figure class="ramo">
+                    <img src="assets/images/hero/ramo-boda.webp" alt="Ramo de rosas rosadas envuelto en papel" width="800" height="1200">
+                    <figcaption>
+                        <span>Arreglo Floral para Boda</span>
+                        <b>S/ 450</b>
+                        <a href="https://wa.me/51945625991?text=Hola%2C%20quiero%20pedir%20el%20Arreglo%20Floral%20para%20Boda.%20%C2%BFPara%20cu%C3%A1ndo%20lo%20tendr%C3%ADan%3F" target="_blank" rel="noopener">Pedir este</a>
+                    </figcaption>
+                </figure>
+                <figure class="ramo">
+                    <img src="assets/images/hero/ramo-sala.webp" alt="Florero de rosas melocotón para la sala" width="800" height="1200">
+                    <figcaption>
+                        <span>Combo Decoración Baño o Sala</span>
+                        <b>S/ 120</b>
+                        <a href="https://wa.me/51945625991?text=Hola%2C%20quiero%20pedir%20el%20Combo%20Decoraci%C3%B3n%20Ba%C3%B1o%20o%20Sala.%20%C2%BFPara%20cu%C3%A1ndo%20lo%20tendr%C3%ADan%3F" target="_blank" rel="noopener">Pedir este</a>
+                    </figcaption>
+                </figure>
             </div>
         </section>
 
         <section class="quick-info">
             <div class="container quick-grid">
-                <div class="info-item"><span class="info-icon">✂️</span><div><small>Calidad</small><strong>Flores Frescas</strong></div></div>
-                <div class="info-item"><span class="info-icon">🕒</span><div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 7 PM</strong></div></div>
+                <div class="info-item"><div><small>Calidad</small><strong>Flores Frescas</strong></div></div>
+                <div class="info-item"><div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 7 PM</strong></div></div>
                 <a href="tel:+51945625991" class="info-item" data-phone-link>
-                    <span class="info-icon">📞</span><div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
+                    <div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
                 </a>
-                <div class="info-item"><span class="info-icon">📍</span><div><small>Delivery</small><strong>Envíos a Domicilio</strong></div></div>
+                <div class="info-item"><div><small>Delivery</small><strong>Envíos a Domicilio</strong></div></div>
             </div>
         </section>
 
@@ -205,7 +226,7 @@
         </div>
         <div class="footer-bottom">
             <div class="container"><p>&copy; <span id="current-year"></span> Florería Esencial. Negocio ficticio de demostración.</p>
-                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20florer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p></div>
+                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20florer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a> · <a href="creditos.html">Créditos fotográficos</a></p></div>
         </div>
     </footer>
 
